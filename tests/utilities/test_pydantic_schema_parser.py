@@ -1,6 +1,5 @@
 from typing import Dict, List, Optional, Union
 
-import pytest
 from pydantic import BaseModel
 
 from crewai.utilities.pydantic_schema_parser import PydanticSchemaParser
