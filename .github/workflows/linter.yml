@@ -9,7 +9,8 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     env:
-      TARGET_BRANCH: ${{ github.event.pull_request.base.ref || github.ref_name }}
+      TARGET_BRANCH: ${{ github.event.pull_request.base.ref || github.ref_name 
+        }}
     steps:
     - uses: actions/checkout@v4
       with:
